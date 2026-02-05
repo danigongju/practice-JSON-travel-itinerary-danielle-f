@@ -1,0 +1,43 @@
+{
+    "tripName": "Birthday Trip",
+    "traveler": {
+        "name": "Danielle Farmer",
+        "contact": {
+            "phone": 123456789,
+            "email": "email@email.com"
+        }
+    },
+    "destinations": [
+        {
+            "location": "Chicago",
+            "arrivalDate": "2026-06-16",
+            "departureDate": "2026-06-26",
+            "activities": [
+                {
+                    "title": "go-karts",
+                    "time": "1:00 PM"
+                },
+                {
+                    "title": "boat dinner",
+                    "time": "6:15 PM"
+                }
+            ]
+        },
+        {
+            "location": "Busan",
+            "arrivalDate": "2026-10-25",
+            "departureDate": "2026-11-10",
+            "activities": [
+                {
+                    "title": "tram ride",
+                    "time": "10:30 AM"
+                },
+                {
+                    "title": "pottery",
+                    "time": "2:00 PM"
+                }
+            ]
+        }
+    ] 
+
+}
